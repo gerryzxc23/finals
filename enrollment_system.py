@@ -1,0 +1,25 @@
+print("=== ENROLLMENT SYSTEM ===")
+
+name = input("Full Name: ")
+address = input("Address: ")
+age = int(input("Age: "))
+
+courses = ["BSIT", "BSCS", "BSIS"]
+print("\nCourses:")
+for i, c in enumerate(courses, 1):
+    print(f"{i}. {c}")
+
+course_choice = int(input("Select course (1-3): "))
+course = courses[course_choice - 1]
+
+subjects = int(input("Number of subjects: "))
+rate = 1500
+total = subjects * rate
+
+print("\n--- ENROLLMENT SUMMARY ---")
+print("Name:", name)
+print("Address:", address)
+print("Age:", age)
+print("Course:", course)
+print("Subjects:", subjects)
+print("Total Payment: ₱", total)
